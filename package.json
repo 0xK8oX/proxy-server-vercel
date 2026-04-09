@@ -1,0 +1,20 @@
+{
+  "name": "@shopilala/proxy-server-vercel",
+  "version": "1.0.0",
+  "description": "Proxy server for Shoalter HKTVmall API GET+body requests - Vercel version",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vercel": "^34.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
